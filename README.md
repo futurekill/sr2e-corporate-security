@@ -1,6 +1,6 @@
 # Shadowrun 2E: Corporate Security Handbook
 
-A Foundry VTT V13 module bringing *Corporate Security Handbook* (FASA 7118) to the [Shadowrun 2nd Edition system](https://github.com/futurekill/sr2e-foundryvtt) (`sr2e`). Security gear, fat bacteria and the BacteriTech netgun, Ares VTOLs and drones, security personnel and archetypes, the Goose totem, new adept powers, and GM reference journals.
+A Foundry VTT module bringing *Corporate Security Handbook* (FASA 7118) to the [Shadowrun 2nd Edition system](https://github.com/futurekill/sr2e-foundryvtt) (`sr2e`). Security gear, fat bacteria and the BacteriTech netgun, Ares VTOLs and drones, security personnel and archetypes, the Goose totem, new adept powers, and GM reference journals.
 
 ## Contents
 
@@ -26,7 +26,7 @@ A Foundry VTT V13 module bringing *Corporate Security Handbook* (FASA 7118) to t
 
 ## Requirements
 
-- Foundry VTT V13
+- Foundry VTT V13 or V14
 - The `sr2e` system, version 0.102.0 or later
 
 ## Installation
